@@ -1,0 +1,6 @@
+{
+  "name": "Parko — თბილისის 3D პარკინგის თამაში",
+  "description": "3D სტარტაპ-პიჩ თამაში საღამოს თბილისის ქუჩებში: ბლუთუზით და GPS-ით ავტომატური პარკინგის პოვნა, მწვანე ნავიგაცია და პარკ-ქულები.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

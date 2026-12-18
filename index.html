@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parko — თბილისის 3D პარკინგის თამაში</title>
+    <meta
+      name="description"
+      content="3D სტარტაპ-პიჩ თამაში საღამოს თბილისის ქუჩებში: ბლუთუზით და GPS-ით ავტომატური პარკინგის პოვნა, მწვანე ნავიგაცია და პარკ-ქულები."
+    />
+    <meta property="og:title" content="Parko — თბილისის 3D პარკინგის თამაში" />
+    <meta
+      property="og:description"
+      content="3D სტარტაპ-პიჩ თამაში საღამოს თბილისის ქუჩებში: ბლუთუზით და GPS-ით ავტომატური პარკინგის პოვნა, მწვანე ნავიგაცია და პარკ-ქულები."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- Fixed-version Three.js CDN (0.170.0) — no build step required -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="canvas-container" aria-label="Parko 3D თბილისის ქუჩა"></div>
+
+    <!-- Step 1 minimal header & test bar (replaced by full HUD & screens in Steps 3 & 7) -->
+    <header class="step-topbar">
+      <div class="brand-lockup">
+        <svg
+          class="brand-logo"
+          width="116"
+          height="36"
+          viewBox="0 0 116 36"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          role="img"
+          aria-label="Parko"
+        >
+          <path
+            d="M16 3C9.925 3 5 7.925 5 14C5 22.25 16 33 16 33C16 33 27 22.25 27 14C27 7.925 22.075 3 16 3Z"
+            fill="#22C55E"
+          />
+          <circle cx="16" cy="14" r="5.2" fill="#0E172A" />
+          <path
+            d="M14.2 16.8V11.2H16.6C17.85 11.2 18.6 11.88 18.6 13C18.6 14.12 17.85 14.8 16.6 14.8H15.5V16.8H14.2Z"
+            fill="#22C55E"
+          />
+          <text
+            x="35"
+            y="25"
+            fill="#F8FAFC"
+            font-family="Space Grotesk, sans-serif"
+            font-size="22"
+            font-weight="700"
+            letter-spacing="-0.03em"
+          >
+            Parko
+          </text>
+        </svg>
+        <span class="brand-divider"></span>
+        <span class="step-label">საღამოს თბილისი • ვაკე–საბურთალო</span>
+      </div>
+    </header>
+
+    <footer class="step-footer-dock">
+      <div class="speed-badge" aria-live="polite">
+        <span id="speed-value">0</span>
+        <span class="speed-unit">კმ/სთ</span>
+      </div>
+      <span class="hint-text">WASD / ისრები — მართვა • Space — სიგნალი და რადარი</span>
+      <button id="radar-btn" class="dock-btn dock-btn-blue" type="button">
+        რადარი (Space)
+      </button>
+      <button id="toggle-bays-btn" class="dock-btn" type="button">
+        ადგილების ფერი
+      </button>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
